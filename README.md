@@ -1,36 +1,26 @@
-# Mauricio Belusso
+**Senior software engineer in Brazil.** Java and AWS on the backend, Angular on the front end. Over 12 years in software. Today I'm at Verx, working for Serasa Experian on regulated transactional systems, where I also review PRs and mentor other developers.
 
-Software Engineer focused on high-concurrency backend architecture, microservices, and resilient systems.
+[Résumé](https://mauriciobelusso.dev/?lang=en) · [Blog (Portuguese)](https://blog.mauriciobelusso.dev) · [LinkedIn](https://www.linkedin.com/in/mauriciobelusso) · [Email](mailto:mauriciobelusso@gmail.com)
 
-[![Site](https://img.shields.io/badge/Site-0f172a?style=flat&logo=githubpages&logoColor=white)](https://mauriciobelusso.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mauriciobelusso)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:mauriciobelusso@gmail.com)
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=flat&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/mauriciobelusso)
+### Recent work
 
----
+- **[Twelve pods back to two](writing/eks-footprint.md).** Moved an in-memory filter into the MongoDB query and the out-of-memory crashes stopped. Reserved memory went from 36 GB to 6 GB.
+- **[Java 17 to 25 with virtual threads](writing/adr-0001-virtual-threads.md).** CPU from 100 to 30 mcores and memory from 1.3 GB to 900 MB, in the same environment.
+- **[Batch processing off the API](https://blog.mauriciobelusso.dev/o-lote-nao-passa-pela-api/)** (pt). Hundreds of thousands of records per run through SQS, with outbox, inbox, retries and a DLQ.
+- **[Document annotations over Kafka and RabbitMQ](https://blog.mauriciobelusso.dev/a-integracao-com-kafka/)** (pt). Results come back by webhook and an inbox drops the duplicates.
+- **[Layouts without a deploy](https://blog.mauriciobelusso.dev/o-layout-saiu-do-deploy/)** (pt). The operations team publishes notification layouts with no code change.
 
-### Focus
+### Before that
 
-- High-frequency APIs, batch processing, and systems under load in the cloud.
-- Distributed architecture, observability, and database tuning.
-- Legacy modernization, maintainability, and continuous delivery.
+- **Softfocus:** Kotlin, sending Santander's credit proposals to Brazil's central bank.
+- **INCRA:** lead developer in a team of 5, with Java, Angular, digital signatures and gov.br login.
+- **Porto Seguro:** logging for an app with about 3 million users, across about 70 microservices.
+- **VIASOFT:** product lead of a sales platform in Java and Angular, with 4 developers and 1 QA.
 
----
+### Stack
 
-### Main technologies
-
-| Layer | Technologies |
-| :--- | :--- |
-| **Languages** | Java, TypeScript, Python, Rust |
-| **Frameworks** | Spring Boot, Hibernate, Angular, Next.js, Node.js |
-| **Databases** | DocumentDB, MongoDB, PostgreSQL |
-| **Observability** | ELK, OpenSearch, CloudWatch, AppDynamics |
-| **Infra & DevOps** | AWS, Kubernetes, Docker, Terraform, Jenkins, GitLab CI, Linux |
-
----
-
-### Writing
-
-- [ADR 0001 — Virtual Threads for I/O-bound Java services](writing/adr-0001-virtual-threads.md)
-- [Twelve pods to two](writing/eks-footprint.md) — leak first, then the EKS bill
-
+- **Backend:** Java 8 to 25, Kotlin, Spring Boot, REST, WebSockets, OAuth2, JWT, JUnit, Mockito
+- **Front end:** Angular, TypeScript, RxJS
+- **Messaging and data:** Kafka, RabbitMQ, SQS, SNS, PostgreSQL, MongoDB
+- **Cloud:** AWS (EKS, S3, CloudWatch), Kubernetes, Helm, Argo Rollouts, Docker, Terraform
+- **Delivery and observability:** Jenkins, GitLab CI, Datadog, OpenSearch
