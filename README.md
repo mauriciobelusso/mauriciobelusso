@@ -1,6 +1,6 @@
 # Mauricio Belusso
 
-Senior backend engineer in Brazil, working mostly with Java, Kotlin and AWS. Over 12 years in software, with Java since 2019. Today I'm at Verx, working for Serasa Experian on regulated transactional systems.
+Senior backend engineer in Brazil, working mostly with Java, Kotlin and AWS, and with Angular on the front end. Over 12 years in software, with Java since 2019. Today I'm at Verx, working for Serasa Experian on regulated transactional systems.
 
 [Résumé](https://mauriciobelusso.dev/?lang=en) · [Blog (in Portuguese)](https://blog.mauriciobelusso.dev) · [LinkedIn](https://www.linkedin.com/in/mauriciobelusso) · [Email](mailto:mauriciobelusso@gmail.com)
 
@@ -17,8 +17,8 @@ Senior backend engineer in Brazil, working mostly with Java, Kotlin and AWS. Ove
 | :--- | :--- |
 | **Languages** | Java (8 to 25), Kotlin |
 | **Backend** | Spring Boot, REST APIs, OAuth2, JWT, JUnit, Mockito |
+| **Front end** | Angular, TypeScript, Node.js for tooling |
 | **Messaging** | Kafka, RabbitMQ, SQS, SNS |
 | **Data** | PostgreSQL, MongoDB |
 | **Cloud and delivery** | AWS, Kubernetes (EKS), Helm, Argo Rollouts, Docker, Terraform, Jenkins, GitLab CI |
 | **Observability** | Datadog, OpenSearch, CloudWatch |
-| **Front end** | Angular |
