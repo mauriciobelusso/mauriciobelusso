@@ -1,36 +1,24 @@
 # Mauricio Belusso
 
-Software Engineer focused on high-concurrency backend architecture, microservices, and resilient systems.
+Senior backend engineer in Brazil, working mostly with Java, Kotlin and AWS. Over 12 years in software, with Java since 2019. Today I'm at Verx, working for Serasa Experian on regulated transactional systems.
 
-[![Site](https://img.shields.io/badge/Site-0f172a?style=flat&logo=githubpages&logoColor=white)](https://mauriciobelusso.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mauriciobelusso)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:mauriciobelusso@gmail.com)
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=flat&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/mauriciobelusso)
+[Résumé](https://mauriciobelusso.dev/?lang=en) · [Blog (in Portuguese)](https://blog.mauriciobelusso.dev) · [LinkedIn](https://www.linkedin.com/in/mauriciobelusso) · [Email](mailto:mauriciobelusso@gmail.com)
 
----
+### Things I've worked on
 
-### Focus
+- **Twelve pods back to two.** An API on EKS kept running out of memory. One screen loaded an entire MongoDB collection on every refresh and filtered it in the JVM. I moved the filter into the query, and reserved memory went from 36 GB to 6 GB. [Write-up](writing/eks-footprint.md)
+- **Java 17 to 25 with virtual threads.** CPU went from 100 to 30 mcores and memory from 1.3 GB to 900 MB in the same environment. [Decision record](writing/adr-0001-virtual-threads.md)
+- **Batch processing off the API.** Hundreds of thousands of records per run through SQS, with outbox, inbox, retries and a DLQ, while the API stays available. [Post in Portuguese](https://blog.mauriciobelusso.dev/o-lote-nao-passa-pela-api/)
+- **Document annotation flow.** Requests go out through Kafka or RabbitMQ, results come back by webhook, and an inbox drops the duplicates. [Post in Portuguese](https://blog.mauriciobelusso.dev/a-integracao-com-kafka/)
 
-- High-frequency APIs, batch processing, and systems under load in the cloud.
-- Distributed architecture, observability, and database tuning.
-- Legacy modernization, maintainability, and continuous delivery.
+### Stack
 
----
-
-### Main technologies
-
-| Layer | Technologies |
+| | |
 | :--- | :--- |
-| **Languages** | Java, TypeScript, Python, Rust |
-| **Frameworks** | Spring Boot, Hibernate, Angular, Next.js, Node.js |
-| **Databases** | DocumentDB, MongoDB, PostgreSQL |
-| **Observability** | ELK, OpenSearch, CloudWatch, AppDynamics |
-| **Infra & DevOps** | AWS, Kubernetes, Docker, Terraform, Jenkins, GitLab CI, Linux |
-
----
-
-### Writing
-
-- [ADR 0001 — Virtual Threads for I/O-bound Java services](writing/adr-0001-virtual-threads.md)
-- [Twelve pods to two](writing/eks-footprint.md) — leak first, then the EKS bill
-
+| **Languages** | Java (8 to 25), Kotlin |
+| **Backend** | Spring Boot, REST APIs, OAuth2, JWT, JUnit, Mockito |
+| **Messaging** | Kafka, RabbitMQ, SQS, SNS |
+| **Data** | PostgreSQL, MongoDB |
+| **Cloud and delivery** | AWS, Kubernetes (EKS), Helm, Argo Rollouts, Docker, Terraform, Jenkins, GitLab CI |
+| **Observability** | Datadog, OpenSearch, CloudWatch |
+| **Front end** | Angular |
